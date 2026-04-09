@@ -16,7 +16,7 @@ public class IncidenciaService {
    private IncidenciaRepository repository;
 
    public IncidenciaService(IncidenciaRepository repo ){
-       this.repository = this.repository;
+       this.repository = repo;
    }
    //Get para obtener todos los id
    public List<Incidencia> obtenerTodos(){
@@ -34,7 +34,7 @@ public class IncidenciaService {
     public void borrar(Long id){
        repository.borrar(id);
     }
-
+    //
     public List<Incidencia> obtenerEstado(Estado estado){
        List<Incidencia> incidencias = new ArrayList<>();
         for (Incidencia i : repository.getAll()){

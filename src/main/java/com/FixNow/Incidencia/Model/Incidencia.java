@@ -18,9 +18,9 @@ public class Incidencia {
     @Setter
     @Getter
 
-    @NotNull
+    @NotNull(message = "El id no puede ir vacio")
     private Long id;
-    @NotBlank
+    @NotBlank(message = "El campo no puede ir vacio")
     private String titulo;
     private String descripcion;
     private String usuarioReportante;
